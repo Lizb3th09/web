@@ -1,0 +1,73 @@
+body {
+    background:
+    linear-gradient(rgba(255, 255, 255, 0.733), rgba(255, 255, 255, 0.5)), /* capa translúcida encima */
+    url("https://vidayestilo.mx/wp-content/uploads/2020/03/DEMOSTRACI%C3%93N-DE-PASTELILLOS-EN-EXPO-REPOSTER%C3%8DA-Y-PAN.jpg");
+ 
+}
+
+
+
+
+
+
+h2 {
+  color: #000000;
+  text-align: center;
+}
+
+
+h1 {
+  color: #f70067;
+  text-align: center;
+}
+
+
+img {
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+  width: 350px;
+  height: 350px;
+}
+
+
+ol {
+  background-color: #a30047;
+  color: #fffcfc;
+  padding: 40px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 20px auto;
+
+}
+
+
+
+ul {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 40px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 20px auto;
+   list-style-position: inside;
+  text-align: left; 
+  padding: 20px 40px; 
+   font-size: 1.2rem;
+  font-weight: bold;
+  
+}
+
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+
+hr {
+  border: 1px solid #000000;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
