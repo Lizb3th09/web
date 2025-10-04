@@ -88,6 +88,7 @@ let estudiantes = [
 
     // 3. Agrupar estudiantes por carrera y calcular el promedio por carrera
 
+    
 
     // 4. Encontrar al estudiante con mejor rendimiento general
     let mejor= estudiantes.reduce((best, est) => est.promedio > best.promedio ? est : best);

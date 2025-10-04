@@ -47,9 +47,6 @@
     const newplay = playlist.filter(cancion => cancion.length > 8);
     console.log("canciones con más de 8 caracteres:", newplay);
 
-
-
-
  console.log('')
  console.log(" ejersicio 3. calificaciones")
  console.log('')

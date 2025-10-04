@@ -40,9 +40,9 @@ console.log("Materias mayor a 90:",alta);
 console.log('')
 
 
-// Ejercicio 2: Inventario de tienda   ESTA MAL
+// Ejercicio 2: Inventario de tienda
 
-console.log("Ejersicio 2")
+console.log("Ejercicio 2")
 console.log('')
 
 const tienda = {
@@ -51,63 +51,37 @@ const tienda = {
     zapatos: 8,
     gorras: 12,
     chaquetas: 3
- };
+};
 
- // 1. Mostrar productos con stock bajo (< 10)   
+// 1. Mostrar productos con stock bajo (< 10)
+console.log("Productos con stock bajo:");
+for (const [producto, cantidad] of Object.entries(tienda)) {
+    if (cantidad < 10) {
+        console.log(`${producto}: ${cantidad}`);
+    }
+}
 
- const bajo = Object.values(tienda).filter(x => x < 10);
-console.log("estock bajo:",bajo);
+// 2. Calcular el total de productos en inventario
+const total = Object.values(tienda).reduce((suma, valor) => suma + valor, 0);
+console.log("Total en inventario:", total);
 
+// 3. Mostrar cada producto con su estado de stock (alto/medio/bajo)
+// alto: > 20, medio: 10–20, bajo: < 10
+console.log("Estado de stock:");
+for (const [producto, cantidad] of Object.entries(tienda)) {
+    let estado = "";
+    if (cantidad > 20) estado = "alto";
+    else if (cantidad >= 10) estado = "medio";
+    else estado = "bajo";
+    console.log(`${producto}: ${cantidad} (${estado})`);
+}
 
+// 4. Crear un resumen del inventario
+const resumen = {
+    totalProductos: total,
+    productosBajo: Object.entries(tienda).filter(([_, c]) => c < 10).length,
+    productosMedio: Object.entries(tienda).filter(([_, c]) => c >= 10 && c <= 20).length,
+    productosAlto: Object.entries(tienda).filter(([_, c]) => c > 20).length
+};
 
- // 2. Calcular el total de productos en inventario
- const product = Object.values(tienda).reduce((suma,valor)=> suma + valor ,0)
- console.log("productos inventario:",product);
-
-// 3. Mostrar cada producto con su estado de stock (alto/
-// medio/bajo)
-
-const Alto = Object.values(tienda).filter(x => x > 10);
-console.log("estock alto:",Alto);
-
-
-
- // 4. Crear un resumen del inventario
-// console.log('')
-
-
-
-
-
-
-
-
-
-
-
-// // Ejercicio 3: Sistema de usuarios
-// console.log("Ejersicio 3")
-// console.log('')
-
-
-
-const usuarios = {
-admin: { rol: "administrador", activo: true, 
-ultimoAcceso: "2024-01-15" },
-juan: { rol: "usuario", activo: true, ultimoAcceso: 
-"2024-01-10" },
- maria: { rol: "moderador", activo: false, ultimoAcceso: 
-"2023-12-20" },
-    carlos: { rol: "usuario", activo: true, ultimoAcceso: 
-"2024-01-12" }
- };
-
-
-
- // 1. Listar todos los nombres de usuario
- // 2. Contar usuarios activos
- // 3. Mostrar usuarios por rol
- // 4. Encontrar el usuario con acceso más reciente
-
-
-
+console.log("Resumen del inventario:", resumen);
